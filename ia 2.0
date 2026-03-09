@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beleza Premium</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#fff0f5;
+}
+
+header{
+background:#ff4da6;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+.produtos{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+margin:30px;
+}
+
+.card{
+background:white;
+width:250px;
+margin:15px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+padding:15px;
+text-align:center;
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+button{
+background:#ff4da6;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#ff1a8c;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#222;
+color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Loja Beleza Premium</h1>
+<p>Os melhores produtos para sua pele</p>
+</header>
+
+<section class="produtos">
+
+<div class="card">
+<img src="https://via.placeholder.com/250">
+<h3>Sérum Facial</h3>
+<p>Pele mais jovem em 7 dias</p>
+<h2>R$97</h2>
+<button>Comprar</button>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/250">
+<h3>Creme Anti-idade</h3>
+<p>Reduz rugas e hidrata</p>
+<h2>R$129</h2>
+<button>Comprar</button>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/250">
+<h3>Óleo Capilar</h3>
+<p>Cabelo forte e brilhante</p>
+<h2>R$79</h2>
+<button>Comprar</button>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Beleza Premium</p>
+</footer>
+
+</body>
+</html>
